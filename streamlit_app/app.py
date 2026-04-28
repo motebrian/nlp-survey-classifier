@@ -548,7 +548,7 @@ def train_pipeline(df: pd.DataFrame):
     # Main classifier: Logistic Regression
     lr = LogisticRegression(
         C=2.0, max_iter=1000,
-        solver="lbfgs", multi_class="multinomial",
+        solver="lbfgs",
         class_weight="balanced", random_state=42,
     )
     lr.fit(X_combined, y)
